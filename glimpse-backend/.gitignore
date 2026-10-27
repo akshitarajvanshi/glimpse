@@ -1,0 +1,13 @@
+.env
+.env.local
+.venv/
+__pycache__/
+*.pyc
+*.db
+uploads/
+frontend_dist/
+.pytest_cache/
+.deepface/
+
+models/*.onnx
+models/*.download
